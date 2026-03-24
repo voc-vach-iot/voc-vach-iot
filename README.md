@@ -1,16 +1,17 @@
-## Hi there 👋
+# Chào mừng đến với Vọc Vạch IoT! 👋
 
-<!--
-**voc-vach-iot/voc-vach-iot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mình là một người đam mê vọc vạch các dòng vi điều khiển và giao thức truyền tin. 
+Đây là nơi lưu trữ toàn bộ code mẫu, sơ đồ mạch và tài liệu từ kênh YouTube **Vọc Vạch IoT**.
 
-Here are some ideas to get you started:
+### 🚀 Những gì bạn sẽ tìm thấy ở đây:
+- 🛠 **Projects:** Các dự án thực chiến với ESP32-C3, ESP8266, Arduino.
+- 📡 **Protocols:** Code mẫu giải mã UART, I2C, SPI, Modbus...
+- 🔌 **Hardwares:** Sơ đồ mạch (Schematics) và file PCB.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔗 Kết nối với mình:
+- 📺 [YouTube](https://www.youtube.com/@vocvachiot)
+- 🔵 [Facebook Fanpage](https://www.facebook.com/vocvachiot)
+- 🎵 [TikTok](https://www.tiktok.com/@vocvachiot)
+
+---
+*"Hết mình vì mạch - Vọc vạch vì đam mê"*
